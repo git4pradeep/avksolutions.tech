@@ -28,7 +28,7 @@ git branch -M main
 
 1. Go to [github.com/new](https://github.com/new)
 2. Repository name: `avksolutions.tech`
-3. Description: "Avksolutions - Enterprise AI Solutions & Products & Products"
+3. Description: "Avksolutions - Enterprise AI Solutions & Products"
 4. Make it Public
 5. Click "Create repository"
 

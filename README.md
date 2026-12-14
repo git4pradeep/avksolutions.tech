@@ -1,6 +1,6 @@
 # Avksolutions Website
 
-Professional website for Avksolutions - Enterprise AI Solutions & Products & Products
+Professional website for Avksolutions - Enterprise AI Solutions & Products
 
 ## Overview
 
