@@ -1,4 +1,4 @@
-# Vercel Deployment Guide for Concepts Infotech Website
+# Vercel Deployment Guide for Avksolutions Website
 
 Complete step-by-step guide to deploy your website to Vercel with your custom domain.
 
@@ -20,7 +20,7 @@ git init
 git config user.name "Your Name"
 git config user.email "pradeep.kothakota@gmail.com"
 git add .
-git commit -m "Initial commit: Concepts Infotech website"
+git commit -m "Initial commit: Avksolutions website"
 git branch -M main
 ```
 
@@ -28,7 +28,7 @@ git branch -M main
 
 1. Go to [github.com/new](https://github.com/new)
 2. Repository name: `avksolutions.tech`
-3. Description: "Concepts Infotech - Enterprise AI Solutions & Products & Products"
+3. Description: "Avksolutions - Enterprise AI Solutions & Products & Products"
 4. Make it Public
 5. Click "Create repository"
 
@@ -240,4 +240,4 @@ git push
 
 ---
 
-**Congratulations!** Your Concepts Infotech website is now live! 🎉
+**Congratulations!** Your Avksolutions website is now live! 🎉

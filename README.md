@@ -1,6 +1,6 @@
-# Concepts Infotech Website
+# Avksolutions Website
 
-Professional website for Concepts Infotech - Enterprise AI Solutions & Products & Products
+Professional website for Avksolutions - Enterprise AI Solutions & Products & Products
 
 ## Overview
 
@@ -33,7 +33,7 @@ This is a modern, responsive website built with HTML5 and CSS3, designed to show
 ```bash
 git init
 git add .
-git commit -m "Initial commit: Concepts Infotech website"
+git commit -m "Initial commit: Avksolutions website"
 git branch -M main
 git remote add origin https://github.com/yourusername/avksolutions.tech.git
 git push -u origin main
@@ -134,4 +134,4 @@ For questions or customizations, contact: hello@avksolutions.tech
 
 ## License
 
-© 2026 Concepts Infotech. All rights reserved.
+© 2026 Avksolutions. All rights reserved.

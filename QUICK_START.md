@@ -1,8 +1,8 @@
-# Concepts Infotech Website - Quick Start Guide
+# Avksolutions Website - Quick Start Guide
 
 ## What You Have
 
-A professional, modern website for Concepts Infotech with:
+A professional, modern website for Avksolutions with:
 - ✨ Responsive design that works on all devices
 - 🎨 Modern blue/gray color scheme (inspired by Gigster)
 - 📱 Mobile-friendly interface
@@ -28,7 +28,7 @@ A professional, modern website for Concepts Infotech with:
 cd C:\Users\admin\Documents\GitHub\avksolutions.tech
 git init
 git add .
-git commit -m "Initial commit: Concepts Infotech website"
+git commit -m "Initial commit: Avksolutions website"
 ```
 
 Then create a repo at [github.com/new](https://github.com/new) and push:

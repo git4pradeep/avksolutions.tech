@@ -1,14 +1,14 @@
 {
   "name": "avksolutions-website",
   "version": "1.0.0",
-  "description": "Concepts Infotech - Enterprise AI Solutions",
+  "description": "Avksolutions - Enterprise AI Solutions",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js"
   },
   "keywords": ["ai", "machine-learning", "enterprise"],
-  "author": "Concepts Infotech",
+  "author": "Avksolutions",
   "license": "MIT",
   "dependencies": {}
 }
