@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "buildCommand": "exit 0",
+  "outputDirectory": ".",
+  "env": {
+    "NODE_ENV": "production"
+  }
+}
